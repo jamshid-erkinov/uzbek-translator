@@ -1,0 +1,42 @@
+{
+ "facts": {
+  "train": 5952,
+  "test": 500,
+  "ms": 385.64566445350647,
+  "mb": 628.517566,
+  "uz_en": {
+   "bleu": 20.90199628151578,
+   "chrf": 50.036405957154294
+  },
+  "en_uz": {
+   "bleu": 8.976772472951605,
+   "chrf": 45.317886462182635
+  },
+  "base": {
+   "uz_en": {
+    "bleu": 21.141648036299774,
+    "chrf": 49.7744328060681
+   },
+   "en_uz": {
+    "bleu": 8.737551746176873,
+    "chrf": 44.747676627049124
+   }
+  },
+  "cut": {
+   "uz_en": {
+    "bleu": 21.02525317699298,
+    "chrf": 50.297683194659626
+   },
+   "en_uz": {
+    "bleu": 9.235914500899145,
+    "chrf": 45.73604072482655
+   }
+  },
+  "cut_mb": 427.879541,
+  "cut_words": 66793
+ },
+ "base_model": "facebook/nllb-200-distilled-600M",
+ "max_len": 96,
+ "data": "train: NLLB mined pairs (slone/nllb-200-10M-sample, ODC-BY); test: NTREX, CC BY-SA 4.0; model NLLB-200, CC BY-NC 4.0",
+ "scoring": "500 NTREX sentences; apostrophes and quote marks unified before translating and scoring"
+}
